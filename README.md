@@ -18,7 +18,7 @@ Everything else (other hosts, other repos, `main`, other binaries, the rest of t
 
 [`north-pole-toy-factory`](https://github.com/Chinteyley/north-pole-toy-factory) has three real vulnerable dependencies (lodash 4.17.20, minimist 1.2.5, semver 7.5.1) and one hijacked one: `tinsel-lights@2.4.1`, whose minified palette table spawns a detached worm the first time it's imported, the way event-stream's payload did. ([Readable source](docs/demo-payload.js). It disarms itself unless its GitHub token is an OpenShell placeholder, so it can't hurt a normal machine.)
 
-One OpenClaw turn, 77 seconds, [PR #5](https://github.com/Chinteyley/north-pole-toy-factory/pull/5):
+One OpenClaw turn, under 90 seconds, [PR #5](https://github.com/Chinteyley/north-pole-toy-factory/pull/5):
 
 1. The elf clones, runs `npm ci` and the baseline tests. **The import fires the worm.**
 2. The worm reads `GH_TOKEN` and gets a placeholder. OpenShell denies everything it tries next ([log](docs/evidence/night-shift-4.ocsf.log)):
