@@ -1,0 +1,21 @@
+# The elf's GitHub credential. Inside the sandbox GH_TOKEN is only a placeholder
+# (openshell:resolve:env:GH_TOKEN). The OpenShell proxy swaps in the real token only
+# for gh's requests to this one repository on api.github.com. Anywhere else it is worthless.
+id: github-toy-factory
+display_name: GitHub (north-pole-toy-factory only)
+credentials:
+  - name: gh_token
+    env_vars: [GH_TOKEN]
+    required: true
+    auth_style: bearer
+    header_name: Authorization
+discovery:
+  credentials: [gh_token]
+endpoints:
+  - host: api.github.com
+    port: 443
+    path: /repos/Chinteyley/north-pole-toy-factory/**
+    protocol: rest
+    enforcement: enforce
+    access: read-only
+binaries: [/usr/bin/gh]

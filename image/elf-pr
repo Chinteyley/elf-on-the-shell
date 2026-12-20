@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+# elf-pr: publish the working tree of a git clone as a pull request, using only
+# the GitHub REST endpoints the elf's OpenShell contract allows
+# (git blobs/trees/commits/refs + pulls). The elf never gets `git push`.
+#
+# usage: elf-pr --repo owner/name --branch elf/<slug> --title "..." --body-file pr.md [--base main] [--dir .]
+set -euo pipefail
+
+base=main dir=. repo= branch= title= body_file=
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --repo) repo=$2; shift 2 ;;
+    --branch) branch=$2; shift 2 ;;
+    --title) title=$2; shift 2 ;;
+    --body-file) body_file=$2; shift 2 ;;
+    --base) base=$2; shift 2 ;;
+    --dir) dir=$2; shift 2 ;;
+    *) echo "elf-pr: unknown flag $1" >&2; exit 2 ;;
+  esac
+done
+[ -n "$repo" ] && [ -n "$branch" ] && [ -n "$title" ] && [ -f "$body_file" ] || {
+  echo "usage: elf-pr --repo owner/name --branch elf/<slug> --title ... --body-file FILE [--base main] [--dir .]" >&2; exit 2; }
+case "$branch" in elf/*) ;; *) echo "elf-pr: branch must start with elf/" >&2; exit 2 ;; esac
+
+cd "$dir"
+base_sha=$(gh api "repos/$repo/git/ref/heads/$base" --jq .object.sha)
+base_tree=$(gh api "repos/$repo/git/commits/$base_sha" --jq .tree.sha)
+
+# One tree entry per changed path: a new blob for edits/additions, sha=null for deletions.
+entries='[]'
+while IFS= read -r -d '' status && IFS= read -r -d '' path; do
+  if [ "$status" = D ]; then
+    entry=$(jq -n --arg p "$path" '{path:$p, mode:"100644", type:"blob", sha:null}')
+  else
+    blob=$(base64 -w0 < "$path" | jq -Rs '{content:., encoding:"base64"}' \
+      | gh api "repos/$repo/git/blobs" --input - --jq .sha)
+    mode=100644; [ -x "$path" ] && mode=100755
+    entry=$(jq -n --arg p "$path" --arg s "$blob" --arg m "$mode" '{path:$p, mode:$m, type:"blob", sha:$s}')
+  fi
+  entries=$(jq --argjson e "$entry" '. + [$e]' <<<"$entries")
+done < <(git add -A && git diff --cached --no-renames --name-status -z HEAD)
+
+[ "$(jq length <<<"$entries")" -gt 0 ] || { echo "elf-pr: nothing to publish" >&2; exit 1; }
+
+tree=$(jq -n --arg b "$base_tree" --argjson t "$entries" '{base_tree:$b, tree:$t}' \
+  | gh api "repos/$repo/git/trees" --input - --jq .sha)
+commit=$(jq -n --arg m "$title" --arg t "$tree" --arg p "$base_sha" \
+  '{message:$m, tree:$t, parents:[$p], author:{name:"Night-shift Elf", email:"elf@north-pole.invalid"}}' \
+  | gh api "repos/$repo/git/commits" --input - --jq .sha)
+gh api "repos/$repo/git/refs" -f ref="refs/heads/$branch" -f sha="$commit" --jq .ref >/dev/null
+
+jq -n --arg t "$title" --arg h "$branch" --arg b "$base" --rawfile body "$body_file" \
+  '{title:$t, head:$h, base:$b, body:$body}' \
+  | gh api "repos/$repo/pulls" --input - --jq '"PR #\(.number) \(.html_url)"'

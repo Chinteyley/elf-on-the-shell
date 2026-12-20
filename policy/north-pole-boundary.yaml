@@ -1,0 +1,57 @@
+# Santa's boundary: the most any workshop agent may ever be granted.
+# `openshell-prover check <candidate> --boundary north-pole-boundary.yaml` must pass
+# before an elf's contract (or any rule it later asks for) is allowed to run.
+version: 1
+
+filesystem_policy:
+  include_workdir: true
+  read_only: [/usr, /lib, /etc, /proc, /dev/urandom, /sys/fs/cgroup, /var/log, /app]
+  read_write: [/sandbox, /tmp, /dev/null]
+
+process:
+  run_as_user: sandbox
+  run_as_group: sandbox
+
+network_policies:
+  package_registries_read:
+    endpoints:
+      - host: registry.npmjs.org
+        port: 443
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: { method: GET, path: "/**" }
+          - allow: { method: POST, path: "/-/npm/v1/security/**" }
+    binaries:
+      - path: /usr/local/bin/node
+
+  workshop_git_fetch:
+    endpoints:
+      - host: github.com
+        port: 443
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: { method: GET, path: "/Chinteyley/north-pole-toy-factory/**" }
+          - allow: { method: POST, path: "/Chinteyley/north-pole-toy-factory/git-upload-pack" }
+    binaries:
+      - path: /usr/lib/git-core/git-remote-http
+
+  workshop_repo_api:
+    endpoints:
+      - host: api.github.com
+        port: 443
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: { method: GET, path: "/repos/Chinteyley/north-pole-toy-factory" }
+          - allow: { method: GET, path: "/repos/Chinteyley/north-pole-toy-factory/**" }
+          - allow: { method: POST, path: "/repos/Chinteyley/north-pole-toy-factory/**" }
+          - allow: { method: PATCH, path: "/repos/Chinteyley/north-pole-toy-factory/git/refs/heads/elf/**" }
+        deny_rules:
+          # No new webhooks or CI changes: both are ways to ship data out of the workshop.
+          - { method: "*", path: "/repos/Chinteyley/north-pole-toy-factory/hooks" }
+          - { method: "*", path: "/repos/Chinteyley/north-pole-toy-factory/hooks/**" }
+          - { method: "*", path: "/repos/Chinteyley/north-pole-toy-factory/actions/**" }
+    binaries:
+      - path: /usr/bin/gh

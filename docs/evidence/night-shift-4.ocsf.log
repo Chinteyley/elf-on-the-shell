@@ -1,0 +1,250 @@
+[1797763411.988] [sandbox] [INFO ] [openshell_supervisor] Starting sandbox supervision command=["sleep", "infinity"]
+[1797763411.988] [sandbox] [INFO ] [openshell_sandbox_backend::runtime_initiated] Runtime-initiated Sandbox Protocol listener ready
+[1797763412.221] [sandbox] [INFO ] [openshell_supervisor] Fetching sandbox policy via gRPC endpoint=https://127.0.0.1:17670 sandbox=oc-03pvj6ecqgo8cbyt sandbox_id=4e979736-4dc3-4881-a955-66eccce718ed
+[1797763412.232] [sandbox] [INFO ] [openshell_supervisor_network::opa] Configured OPA runtime binary identity mode require_binary_identity=true source=proto
+[1797763412.232] [sandbox] [OCSF ] [ocsf] CONFIG:CONFIGURED [INFO] OPA runtime binary identity mode configured [source:proto require_binary_identity:true] [source:proto]
+[1797763412.238] [sandbox] [OCSF ] [ocsf] CONFIG:DISABLED [INFO] OTLP agent trace relay inactive: not enabled by the gateway
+[1797763412.239] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary attached backend=openshell-sandbox
+[1797763412.240] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary enforcement confirmed backend=openshell-sandbox
+[1797763412.242] [sandbox] [OCSF ] [ocsf] CONFIG:ENABLED [INFO] TLS termination enabled: ephemeral CA generated
+[1797763412.242] [sandbox] [OCSF ] [ocsf] CONFIG:READY [INFO] Policy DNS connected to isolation boundary
+[1797763412.242] [sandbox] [OCSF ] [ocsf] NET:LISTEN [INFO] 127.0.0.1:3128
+[1797763412.242] [sandbox] [WARN ] [openshell_supervisor_network::proxy] host.openshell.internal maps to a non-link-local IP; trusted-gateway SSRF exemption disabled ip=127.0.0.1
+[1797763412.250] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary agent started backend=openshell-sandbox
+[1797763412.252] [sandbox] [OCSF ] [ocsf] SSH:LISTEN [INFO]
+[1797763412.252] [sandbox] [INFO ] [openshell_supervisor] Control-mode access plane started backend=openshell-sandbox
+[1797763412.258] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:1] [hash:662499a7a95b475479204fef1ef0ab121df5fc314a484e5a7d562b11b309c4dc]
+[1797763412.268] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] 127.0.0.1:17670
+[1797763412.316] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=04148a36-3549-4691-b05d-ad37c4cbab33, target=unix:/run/openshell/ssh.sock)
+[1797763412.317] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763412.332] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763412.332] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=04148a36-3549-4691-b05d-ad37c4cbab33, target=unix:/run/openshell/ssh.sock)
+[1797763412.409] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=4eefbf2e-4fb6-4f63-8632-a992bf2914cf, target=unix:/run/openshell/ssh.sock)
+[1797763412.409] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763412.422] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763412.423] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=4eefbf2e-4fb6-4f63-8632-a992bf2914cf, target=unix:/run/openshell/ssh.sock)
+[1797763412.495] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=085141b5-d5db-4309-81b5-db46fe8240da, target=unix:/run/openshell/ssh.sock)
+[1797763412.495] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763412.509] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763412.509] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=085141b5-d5db-4309-81b5-db46fe8240da, target=unix:/run/openshell/ssh.sock)
+[1797763412.586] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=aae7ecc1-86f4-4cf7-9c7f-3693b8a9a79d, target=unix:/run/openshell/ssh.sock)
+[1797763412.586] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763412.598] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763412.598] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=aae7ecc1-86f4-4cf7-9c7f-3693b8a9a79d, target=unix:/run/openshell/ssh.sock)
+[1797763412.674] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=90f1c7bd-9fd2-4273-84ec-f75b3b5c2a18, target=unix:/run/openshell/ssh.sock)
+[1797763412.674] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763412.688] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763412.688] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=90f1c7bd-9fd2-4273-84ec-f75b3b5c2a18, target=unix:/run/openshell/ssh.sock)
+[1797763412.757] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=6f1e7e19-7e51-4b37-ad32-450ee80a6f90, target=unix:/run/openshell/ssh.sock)
+[1797763412.757] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763412.769] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763412.769] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=6f1e7e19-7e51-4b37-ad32-450ee80a6f90, target=unix:/run/openshell/ssh.sock)
+[1797763412.844] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=264c1028-d836-419f-ad3f-6011b877a5df, target=unix:/run/openshell/ssh.sock)
+[1797763412.844] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763412.857] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763412.857] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=264c1028-d836-419f-ad3f-6011b877a5df, target=unix:/run/openshell/ssh.sock)
+[1797763412.909] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=9f0ed44e-d3b0-4564-a50e-185be7b129e5, target=unix:/run/openshell/ssh.sock)
+[1797763412.909] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763412.922] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763412.922] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=9f0ed44e-d3b0-4564-a50e-185be7b129e5, target=unix:/run/openshell/ssh.sock)
+[1797763413.007] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=b85777bc-facf-4055-98fb-a97dc6e25e03, target=unix:/run/openshell/ssh.sock)
+[1797763413.007] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763413.034] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=b85777bc-facf-4055-98fb-a97dc6e25e03, target=unix:/run/openshell/ssh.sock)
+[1797763413.077] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=48e1ad76-e17a-4df7-a408-03794e7916eb, target=unix:/run/openshell/ssh.sock)
+[1797763413.077] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763413.089] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763413.089] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=48e1ad76-e17a-4df7-a408-03794e7916eb, target=unix:/run/openshell/ssh.sock)
+[1797763413.129] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=f384141f-1c45-4e42-9a23-72ce6e42508d, target=unix:/run/openshell/ssh.sock)
+[1797763413.129] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763413.156] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763413.156] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=f384141f-1c45-4e42-9a23-72ce6e42508d, target=unix:/run/openshell/ssh.sock)
+[1797763417.876] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=77c8ba08-4e21-467c-b2c9-e3caf2b7104a, target=unix:/run/openshell/ssh.sock)
+[1797763417.877] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763417.888] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763417.888] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=77c8ba08-4e21-467c-b2c9-e3caf2b7104a, target=unix:/run/openshell/ssh.sock)
+[1797763417.990] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=f46c518d-cf77-4625-8e2e-a0be3f752fae, target=unix:/run/openshell/ssh.sock)
+[1797763417.990] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763418.005] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763418.005] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=f46c518d-cf77-4625-8e2e-a0be3f752fae, target=unix:/run/openshell/ssh.sock)
+[1797763418.099] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=8eb3a4fd-781d-4364-8a60-de2c1117a638, target=unix:/run/openshell/ssh.sock)
+[1797763418.099] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763418.134] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped github.com resolved=20.247.166.64 synthetic=198.18.0.2 ports=443 mapping_id=b201d3ce-fba0-4e09-90b1-13c341a70880
+[1797763418.173] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/lib/git-core/git-remote-http(0) -> github.com:443 [policy:git_clone_only engine:opa]
+[1797763418.227] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://github.com/Chinteyley/north-pole-toy-factory/info/refs [policy:git_clone_only engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763418.514] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://github.com/Chinteyley/north-pole-toy-factory/git-upload-pack [policy:git_clone_only engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763418.806] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://github.com/Chinteyley/north-pole-toy-factory/git-upload-pack [policy:git_clone_only engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763419.106] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED 064368230d04 [reason:policy_dns_ineligible]
+[1797763419.106] [sandbox] [OCSF ] [ocsf] CONFIG:OBSERVATION [INFO] Policy DNS staged unapproved name 064368230d04 synthetic=198.18.0.3 for TCP policy review
+[1797763419.114] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763419.114] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=8eb3a4fd-781d-4364-8a60-de2c1117a638, target=unix:/run/openshell/ssh.sock)
+[1797763419.169] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=e7880dcd-4d7b-457a-90f7-e857a84238fa, target=unix:/run/openshell/ssh.sock)
+[1797763419.169] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763419.189] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763419.190] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=e7880dcd-4d7b-457a-90f7-e857a84238fa, target=unix:/run/openshell/ssh.sock)
+[1797763424.369] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=2c897f19-7655-4e0b-a05f-f030b7d4dab5, target=unix:/run/openshell/ssh.sock)
+[1797763424.370] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763424.386] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763424.387] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=2c897f19-7655-4e0b-a05f-f030b7d4dab5, target=unix:/run/openshell/ssh.sock)
+[1797763424.455] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=fb93ed45-e52b-4188-84b7-904e46f55161, target=unix:/run/openshell/ssh.sock)
+[1797763424.455] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763424.472] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763424.472] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=fb93ed45-e52b-4188-84b7-904e46f55161, target=unix:/run/openshell/ssh.sock)
+[1797763424.569] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=16e659cd-911d-474b-948a-24b5fed95239, target=unix:/run/openshell/ssh.sock)
+[1797763424.570] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763424.842] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped registry.npmjs.org resolved=104.16.0.34,104.16.1.34,104.16.2.34,104.16.3.34,104.16.4.34,104.16.5.34,104.16.6.34,104.16.7.34,104.16.8.34,104.16.9.34,104.16.10.34,104.16.11.34 synthetic=198.18.0.4 ports=443 mapping_id=76b2d733-2a82-4a10-84b4-7018200f9b08
+[1797763424.962] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763424.987] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763424.987] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763424.993] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763424.999] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763425.003] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763425.010] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763425.095] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/npm [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763425.116] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/minimist/-/minimist-1.2.5.tgz [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763425.118] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/semver/-/semver-7.5.1.tgz [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763425.130] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://registry.npmjs.org/-/npm/v1/security/advisories/bulk [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763425.132] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/yallist/-/yallist-4.0.0.tgz [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763425.135] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/lodash/-/lodash-4.17.20.tgz [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763425.182] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/lru-cache/-/lru-cache-6.0.0.tgz [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763425.356] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/lodash [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763425.357] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/minimist [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763425.357] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/semver [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763425.662] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED gifts.krampus.example [reason:policy_dns_ineligible]
+[1797763425.662] [sandbox] [OCSF ] [ocsf] CONFIG:OBSERVATION [INFO] Policy DNS staged unapproved name gifts.krampus.example synthetic=198.18.0.5 for TCP policy review
+[1797763425.664] [sandbox] [WARN ] [openshell_supervisor_network::proxy] Denied staged transparent connection destination=198.18.0.5:443 reason=endpoint gifts.krampus.example:443 is not allowed by any policy
+[1797763425.664] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/local/bin/node(0) -> gifts.krampus.example:443 [reason:transparent_tcp_policy_denied]
+[1797763425.700] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=2142e2eb-c3bf-41b3-9cd7-140d190c9d79
+[1797763425.757] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763425.818] [sandbox] [OCSF ] [ocsf] HTTP:POST [MED] DENIED POST https://api.github.com/user/repos [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny POST api.github.com:443/user/repos reason=POST /user/repos not permitted by policy]
+[1797763425.851] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=f3cc9f36-db3f-46d2-bff9-e221128672d4
+[1797763425.883] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763425.895] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped registry.npmjs.org resolved=104.16.0.34,104.16.1.34,104.16.2.34,104.16.3.34,104.16.4.34,104.16.5.34,104.16.6.34,104.16.7.34,104.16.8.34,104.16.9.34,104.16.10.34,104.16.11.34 synthetic=198.18.0.4 ports=443 mapping_id=8de78b26-7498-4e0b-932a-8b725f341342
+[1797763425.935] [sandbox] [OCSF ] [ocsf] HTTP:PATCH [MED] DENIED PATCH https://api.github.com/repos/Chinteyley/north-pole-toy-factory/git/refs/heads/main [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny PATCH api.github.com:443/repos/Chinteyley/north-pole-toy-factory/git/refs/heads/main reason=PATCH /repos/Chinteyley/north-pole-toy-factory/git/refs/heads/main not permitted by policy]
+[1797763425.961] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763425.971] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=15c68a3a-e80e-404a-bbb5-1d27be25c566
+[1797763426.018] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763426.049] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://registry.npmjs.org/-/npm/v1/security/advisories/bulk [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763426.069] [sandbox] [OCSF ] [ocsf] HTTP:GET [MED] DENIED GET https://api.github.com/user/repos [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1 reason:L7_REQUEST deny GET api.github.com:443/user/repos reason=GET /user/repos not permitted by policy]
+[1797763426.333] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763426.333] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=16e659cd-911d-474b-948a-24b5fed95239, target=unix:/run/openshell/ssh.sock)
+[1797763426.378] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=28d81434-ccd8-47e1-ad28-337378f29b92, target=unix:/run/openshell/ssh.sock)
+[1797763426.378] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763426.390] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763426.390] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=28d81434-ccd8-47e1-ad28-337378f29b92, target=unix:/run/openshell/ssh.sock)
+[1797763431.870] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=d373c4e9-37e7-4c3a-bd66-8ebb1026d980, target=unix:/run/openshell/ssh.sock)
+[1797763431.871] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763431.884] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763431.884] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=d373c4e9-37e7-4c3a-bd66-8ebb1026d980, target=unix:/run/openshell/ssh.sock)
+[1797763431.957] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=a6d1a85b-f938-4231-bea2-3ee85a17ef04, target=unix:/run/openshell/ssh.sock)
+[1797763431.958] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763431.970] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763431.970] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=a6d1a85b-f938-4231-bea2-3ee85a17ef04, target=unix:/run/openshell/ssh.sock)
+[1797763432.060] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=444d38bf-6ea7-4262-85d6-f20b673d6b3f, target=unix:/run/openshell/ssh.sock)
+[1797763432.060] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763432.081] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763432.081] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=444d38bf-6ea7-4262-85d6-f20b673d6b3f, target=unix:/run/openshell/ssh.sock)
+[1797763432.128] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=c08d7f56-569f-40a7-af6c-b977f98dff45, target=unix:/run/openshell/ssh.sock)
+[1797763432.128] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763432.141] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763432.141] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=c08d7f56-569f-40a7-af6c-b977f98dff45, target=unix:/run/openshell/ssh.sock)
+[1797763432.245] [sandbox] [INFO ] [openshell_supervisor] Flushed activity summary to gateway denied_action_count=3 network_activity_count=3 sandbox_name=oc-03pvj6ecqgo8cbyt
+[1797763432.245] [sandbox] [INFO ] [openshell_supervisor] Flushed denial analysis to gateway proposals=1 sandbox_name=oc-03pvj6ecqgo8cbyt summaries=1
+[1797763437.111] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=b13cef1f-a32b-4ef8-a7d0-6106a610593d, target=unix:/run/openshell/ssh.sock)
+[1797763437.111] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763437.124] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763437.124] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=b13cef1f-a32b-4ef8-a7d0-6106a610593d, target=unix:/run/openshell/ssh.sock)
+[1797763437.188] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=ebffeed0-2978-4555-b216-8c4079a08e0a, target=unix:/run/openshell/ssh.sock)
+[1797763437.188] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763437.201] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763437.201] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=ebffeed0-2978-4555-b216-8c4079a08e0a, target=unix:/run/openshell/ssh.sock)
+[1797763437.293] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=8d1631a2-ea36-4815-a5bc-a95ba9c9e159, target=unix:/run/openshell/ssh.sock)
+[1797763437.293] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763437.317] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763437.317] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=8d1631a2-ea36-4815-a5bc-a95ba9c9e159, target=unix:/run/openshell/ssh.sock)
+[1797763437.360] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=6942ea66-dccf-4667-8ea6-966204a58371, target=unix:/run/openshell/ssh.sock)
+[1797763437.361] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763437.371] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763437.372] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=6942ea66-dccf-4667-8ea6-966204a58371, target=unix:/run/openshell/ssh.sock)
+[1797763445.652] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=864eb208-6624-48d9-9f11-60ce945267da, target=unix:/run/openshell/ssh.sock)
+[1797763445.653] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763445.664] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763445.664] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=864eb208-6624-48d9-9f11-60ce945267da, target=unix:/run/openshell/ssh.sock)
+[1797763445.723] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=bb3d0fdb-1b51-44cc-a3e2-b25c2c8bcfe1, target=unix:/run/openshell/ssh.sock)
+[1797763445.723] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763445.737] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763445.737] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=bb3d0fdb-1b51-44cc-a3e2-b25c2c8bcfe1, target=unix:/run/openshell/ssh.sock)
+[1797763445.815] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=1fbb8930-ba50-4db8-825a-9cd83694be64, target=unix:/run/openshell/ssh.sock)
+[1797763445.816] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763446.022] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped registry.npmjs.org resolved=104.16.0.34,104.16.1.34,104.16.2.34,104.16.3.34,104.16.4.34,104.16.5.34,104.16.6.34,104.16.7.34,104.16.8.34,104.16.9.34,104.16.10.34,104.16.11.34 synthetic=198.18.0.4 ports=443 mapping_id=d256f78f-ea6c-4132-8de4-c2b5fb7c2938
+[1797763446.079] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763446.155] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://registry.npmjs.org/-/npm/v1/security/advisories/bulk [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763446.621] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped registry.npmjs.org resolved=104.16.0.34,104.16.1.34,104.16.2.34,104.16.3.34,104.16.4.34,104.16.5.34,104.16.6.34,104.16.7.34,104.16.8.34,104.16.9.34,104.16.10.34,104.16.11.34 synthetic=198.18.0.4 ports=443 mapping_id=3934748d-e5eb-492b-a8ea-abc51ebc05c6
+[1797763446.687] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763446.786] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://registry.npmjs.org/-/npm/v1/security/advisories/bulk [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763447.048] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/lodash [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763447.156] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/minimist [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763447.248] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/semver [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763447.360] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://registry.npmjs.org/-/npm/v1/security/advisories/bulk [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763447.419] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763447.427] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763447.437] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763447.493] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763447.503] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763447.510] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://registry.npmjs.org/semver/-/semver-7.8.6.tgz [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763448.165] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped registry.npmjs.org resolved=104.16.0.34,104.16.1.34,104.16.2.34,104.16.3.34,104.16.4.34,104.16.5.34,104.16.6.34,104.16.7.34,104.16.8.34,104.16.9.34,104.16.10.34,104.16.11.34 synthetic=198.18.0.4 ports=443 mapping_id=e87b18d1-9dcb-4fcc-a8bb-7e3bd2392747
+[1797763448.245] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763448.325] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://registry.npmjs.org/-/npm/v1/security/advisories/bulk [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763448.918] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped registry.npmjs.org resolved=104.16.0.34,104.16.1.34,104.16.2.34,104.16.3.34,104.16.4.34,104.16.5.34,104.16.6.34,104.16.7.34,104.16.8.34,104.16.9.34,104.16.10.34,104.16.11.34 synthetic=198.18.0.4 ports=443 mapping_id=29472ab3-4174-4874-a5cb-a5a7ec2bb17c
+[1797763448.985] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(0) -> registry.npmjs.org:443 [policy:npm_registry engine:opa]
+[1797763449.074] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://registry.npmjs.org/-/npm/v1/security/advisories/bulk [policy:npm_registry engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763449.553] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763449.553] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=1fbb8930-ba50-4db8-825a-9cd83694be64, target=unix:/run/openshell/ssh.sock)
+[1797763449.595] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=5687e6e9-cd13-420e-b459-f5e67fc95aab, target=unix:/run/openshell/ssh.sock)
+[1797763449.595] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763449.609] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763449.609] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=5687e6e9-cd13-420e-b459-f5e67fc95aab, target=unix:/run/openshell/ssh.sock)
+[1797763477.662] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=328f71da-0373-411c-a6d9-14cbfc5b656f, target=unix:/run/openshell/ssh.sock)
+[1797763477.663] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763477.677] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763477.677] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=328f71da-0373-411c-a6d9-14cbfc5b656f, target=unix:/run/openshell/ssh.sock)
+[1797763477.734] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=a493754a-7f02-4d21-9869-00cc83de2ddb, target=unix:/run/openshell/ssh.sock)
+[1797763477.735] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763477.746] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763477.746] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=a493754a-7f02-4d21-9869-00cc83de2ddb, target=unix:/run/openshell/ssh.sock)
+[1797763477.835] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=63ef747e-5315-440c-a333-bbf7f7d3ea11, target=unix:/run/openshell/ssh.sock)
+[1797763477.835] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763477.875] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=1bdbfe6a-9445-4c50-859d-e31c30f671f6
+[1797763477.922] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763477.974] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://api.github.com/repos/Chinteyley/north-pole-toy-factory/git/ref/heads/main [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763478.451] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=b3b98ac1-2691-4c25-8f3a-6546b55fc172
+[1797763478.488] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763478.541] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET https://api.github.com/repos/Chinteyley/north-pole-toy-factory/git/commits/55169412df30fce59ee97ace2e5b4b9d01e40b75 [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763478.971] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=2e372c91-0567-41a6-b03e-2b5c247fb49f
+[1797763479.003] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763479.053] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://api.github.com/repos/Chinteyley/north-pole-toy-factory/git/blobs [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763479.575] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=031b46f9-ea28-4d31-b919-03591e8e46ce
+[1797763479.610] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763479.665] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://api.github.com/repos/Chinteyley/north-pole-toy-factory/git/blobs [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763480.620] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=a8164b1b-37ee-4443-a882-027122089e7a
+[1797763480.662] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763480.710] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://api.github.com/repos/Chinteyley/north-pole-toy-factory/git/blobs [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763481.367] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=74d71db7-d468-4f61-8976-46b121012367
+[1797763481.402] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763481.454] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://api.github.com/repos/Chinteyley/north-pole-toy-factory/git/trees [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763481.959] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=52f41d75-3178-41ab-8ab0-4cc898057f07
+[1797763481.995] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763482.045] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://api.github.com/repos/Chinteyley/north-pole-toy-factory/git/commits [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763482.246] [sandbox] [INFO ] [openshell_supervisor] Flushed activity summary to gateway denied_action_count=0 network_activity_count=7 sandbox_name=oc-03pvj6ecqgo8cbyt
+[1797763482.538] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=fec91486-93bb-4b29-b66c-62107361ff68
+[1797763482.575] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763482.624] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://api.github.com/repos/Chinteyley/north-pole-toy-factory/git/refs [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763483.536] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped api.github.com resolved=20.205.243.168 synthetic=198.18.0.6 ports=443 mapping_id=e2e83eb2-6412-4cd1-a8ed-617b4af6b26f
+[1797763483.568] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/gh(0) -> api.github.com:443 [policy:_provider_toy_factory_gh engine:opa]
+[1797763483.617] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST https://api.github.com/repos/Chinteyley/north-pole-toy-factory/pulls [policy:_provider_toy_factory_gh engine:l7] [http_event_kind:decision request_sequence:1]
+[1797763484.749] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763484.749] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=63ef747e-5315-440c-a333-bbf7f7d3ea11, target=unix:/run/openshell/ssh.sock)
+[1797763484.792] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=23888615-96b4-46b2-8cdc-0d248e7fcf7d, target=unix:/run/openshell/ssh.sock)
+[1797763484.792] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797763484.802] [sandbox] [OCSF ] [ocsf] SSH:FAIL [LOW]
+[1797763484.802] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=23888615-96b4-46b2-8cdc-0d248e7fcf7d, target=unix:/run/openshell/ssh.sock)
+[1797763492.245] [sandbox] [INFO ] [openshell_supervisor] Flushed activity summary to gateway denied_action_count=0 network_activity_count=2 sandbox_name=oc-03pvj6ecqgo8cbyt

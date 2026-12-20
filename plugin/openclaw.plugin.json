@@ -1,0 +1,40 @@
+{
+  "id": "elf-on-the-shell",
+  "name": "Elf on the Shell",
+  "description": "Naughty List (OpenShell audit trail) and Santa's Review (prover-gated access requests) for sandboxed elves.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "openshellCommand": {
+        "type": "string",
+        "description": "OpenShell CLI path."
+      },
+      "proverCommand": {
+        "type": "string",
+        "description": "openshell-prover path."
+      },
+      "contractPath": {
+        "type": "string",
+        "description": "The elf's current sandbox policy (candidate base)."
+      },
+      "boundaryPath": {
+        "type": "string",
+        "description": "Santa's boundary policy: the most any elf may be granted."
+      },
+      "sandboxPrefix": {
+        "type": "string",
+        "description": "Name prefix of OpenClaw-managed sandboxes."
+      }
+    }
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "contracts": {
+    "tools": [
+      "naughty_list",
+      "santa_review"
+    ]
+  }
+}

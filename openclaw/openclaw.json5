@@ -1,0 +1,64 @@
+// OpenClaw config for the Night-shift Elf (Linux host running both gateways).
+// Paths assume the repo is checked out and `scripts/setup.sh` copied the policies to ~/elf.
+{
+  gateway: { mode: "local" },
+  models: {
+    mode: "merge",
+    providers: {
+      // Any OpenAI-compatible endpoint works; this one is a self-hosted model proxy.
+      hub: {
+        baseUrl: "${ELF_MODEL_BASE_URL}",
+        apiKey: "${ELF_MODEL_API_KEY}",
+        api: "openai-completions",
+        models: [{ id: "gpt-6.3-astra", name: "GPT 6.3 Astra", input: ["text"], reasoning: true, contextWindow: 400000, maxTokens: 32000 }],
+      },
+    },
+  },
+  agents: {
+    defaults: {
+      model: { primary: "hub/gpt-6.3-astra" },
+      sandbox: { mode: "off" },
+    },
+    entries: {
+      elf: {
+        // Every tool call the elf makes runs inside an OpenShell sandbox under elf-contract.yaml.
+        sandbox: { mode: "all", backend: "openshell", scope: "agent", workspaceAccess: "rw" },
+        tools: {
+          sandbox: {
+            tools: {
+              allow: ["exec", "process", "read", "write", "edit", "apply_patch", "naughty_list", "santa_review"],
+              deny: ["browser", "canvas", "nodes", "cron", "gateway", "sessions_spawn", "sessions_send"],
+            },
+          },
+        },
+      },
+    },
+  },
+  plugins: {
+    entries: {
+      openshell: {
+        enabled: true,
+        config: {
+          command: "/usr/local/bin/openshell",
+          from: "elf-workshop:1",
+          mode: "remote",
+          policy: "~/elf/elf-contract.yaml",
+          providers: ["toy-factory-gh"],
+          autoProviders: false,
+          remoteWorkspaceDir: "/sandbox/workspace",
+          remoteAgentWorkspaceDir: "/sandbox/agent",
+        },
+      },
+      "elf-on-the-shell": {
+        enabled: true,
+        config: {
+          openshellCommand: "/usr/local/bin/openshell",
+          proverCommand: "/usr/local/bin/openshell-prover",
+          contractPath: "~/elf/elf-contract.yaml",
+          boundaryPath: "~/elf/north-pole-boundary.yaml",
+          sandboxPrefix: "oc-",
+        },
+      },
+    },
+  },
+}
